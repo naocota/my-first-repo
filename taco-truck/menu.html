@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>メニュー｜TACO TRUCK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Plus+Jakarta+Sans:wght@500;700;800&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+<div class="app" id="top">
+
+  <!-- ===== M-08 Header（TOPと同じ。ロゴでTOPへ戻る） ===== -->
+  <header class="header">
+    <a href="index.html" class="brand" aria-label="TACO TRUCK トップページへ">
+      <img class="brand__logo" src="assets/logo.png" alt="TACO TRUCK ロゴ" width="32" height="32" onerror="this.hidden=true">
+      <span class="brand__name">TACO TRUCK</span>
+      <span class="badge-open"><span class="dot"></span>OPEN</span>
+    </a>
+    <div class="header__actions">
+      <a class="round-btn round-btn--soft" href="tel:09012345678" aria-label="トラックに電話する">
+        <img src="assets/icon-phone.svg" alt="" width="15" height="15">
+      </a>
+      <a class="round-btn round-btn--orange" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%B8%8B%E8%B0%B7%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88" target="_blank" rel="noopener" aria-label="出店場所への道順をGoogleマップで開く">
+        <img src="assets/icon-directions.svg" alt="" width="16.6667" height="16.6667">
+      </a>
+    </div>
+  </header>
+
+  <main class="main mn">
+    <!-- ===== M-01 ページ見出し ===== -->
+    <div class="mn-head">
+      <div class="mn-head__badges">
+        <span class="mn-badge mn-badge--orange"><img src="assets/menu/icon-hero.svg" alt="" width="9.33333" height="11.0833">本格タコス＆ストリートスナック</span>
+        <span class="mn-badge mn-badge--green"><span class="mn-badge__dot"></span>現在キッチン稼働中</span>
+      </div>
+      <div class="mn-head__title">
+        <h1>メニュー</h1>
+        <p>価格はすべて税込です</p>
+      </div>
+      <p class="mn-head__lead">注文はトラックの注文口で承ります。できたての熱々をどうぞ！</p>
+    </div>
+
+    <!-- カテゴリへのジャンプ（画面上部に固定） -->
+    <nav class="cat-nav" aria-label="カテゴリ">
+      <a class="cat-pill is-active" href="#tacos" data-target="tacos"><span class="cat-pill__icon" style="--icon:url(assets/menu/cat-tacos.svg);--w:15px;--h:13.5px"></span>タコス</a>
+      <a class="cat-pill" href="#sides" data-target="sides"><span class="cat-pill__icon" style="--icon:url(assets/menu/cat-sides.svg);--w:15.375px;--h:16.5px"></span>サイド</a>
+      <a class="cat-pill" href="#drinks" data-target="drinks"><span class="cat-pill__icon" style="--icon:url(assets/menu/cat-drinks.svg);--w:13.5px;--h:13.5px"></span>ドリンク</a>
+      <a class="cat-pill cat-pill--sub" href="#guide" data-target="guide"><span class="cat-pill__icon" style="--icon:url(assets/menu/cat-info.svg);--w:15px;--h:15px"></span>ご案内</a>
+    </nav>
+
+    <div class="mn-body">
+      <!-- ===== M-02 カテゴリ：タコス ===== -->
+      <section class="cat" id="tacos">
+        <div class="cat__head cat__head--tacos">
+          <div class="cat__title">
+            <span class="cat__icon"><img src="assets/menu/sec-tacos.svg" alt="" width="16.6667" height="15"></span>
+            <h2>タコス<small>TACOS</small></h2>
+          </div>
+          <span class="cat__count">全4品</span>
+        </div>
+
+        <div class="cat__list">
+          <!-- M-03 メニューカード / M-04 人気 / M-05 辛さ / M-06 特徴 -->
+          <article class="item">
+            <div class="item__photo">
+              <img class="item__img" src="assets/menu/taco-carnitas.jpg" alt="自家製カルニタスタコス" onerror="this.hidden=true">
+              <span class="rank rank--1"><img src="assets/menu/rank1.svg" alt="" width="10" height="13.125">人気1位</span>
+              <span class="price-pill">¥550</span>
+            </div>
+            <div class="item__body">
+              <h3 class="item__name">自家製カルニタスタコス</h3>
+              <p class="item__sub">豚肉のコンフィ ＆ フレッシュサルサ</p>
+              <p class="item__desc">じっくり煮込んだホロホロ豚肉とフレッシュサルサ、ライム。当店看板メニュー！</p>
+              <div class="item__foot">
+                <div class="labels"><span class="label"><img src="assets/menu/icon-cilantro.svg" alt="" width="9.20587" height="9.20417">パクチー抜き可</span></div>
+                <span class="heat" aria-label="辛さ 3段階中1"><span>辛さ</span><img src="assets/menu/chili-on.svg" alt="" width="10" height="11.25"><img src="assets/menu/chili-off.svg" alt="" width="10" height="11.875"><img src="assets/menu/chili-off.svg" alt="" width="10" height="11.875"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item">
+            <div class="item__photo">
+              <img class="item__img" src="assets/menu/taco-beef.jpg" alt="スパイシービーフ＆ハラペーニョタコス" onerror="this.hidden=true">
+              <span class="rank rank--3"><img src="assets/menu/rank3.svg" alt="" width="12.5" height="11.875">人気3位</span>
+              <span class="price-pill">¥600</span>
+            </div>
+            <div class="item__body">
+              <h3 class="item__name">スパイシービーフ＆ハラペーニョタコス</h3>
+              <p class="item__sub">特製スパイス牛挽肉 ＆ 生ハラペーニョ</p>
+              <p class="item__desc">特製スパイスで香ばしく炒めた牛肉とピリ辛ハラペーニョの刺激的な組み合わせ。</p>
+              <div class="item__foot">
+                <div class="labels"><span class="label"><img src="assets/menu/icon-cilantro.svg" alt="" width="9.20587" height="9.20417">パクチー抜き可</span></div>
+                <span class="heat heat--hot" aria-label="辛さ 3段階中3（辛口）"><span>辛口</span><img src="assets/menu/chili-hot.svg" alt="" width="10" height="11.25"><img src="assets/menu/chili-hot.svg" alt="" width="10" height="11.25"><img src="assets/menu/chili-hot.svg" alt="" width="10" height="11.25"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item">
+            <div class="item__photo">
+              <img class="item__img" src="assets/menu/taco-avocado.jpg" alt="フレッシュアボカド＆ブラックビーンズのタコス" onerror="this.hidden=true">
+              <span class="price-pill">¥580</span>
+            </div>
+            <div class="item__body">
+              <h3 class="item__name">フレッシュアボカド＆ブラックビーンズ</h3>
+              <p class="item__sub">完熟アボカド ＆ 自家製ピコデガヨ</p>
+              <p class="item__desc">濃厚アボカドと黒豆、自家製ピコデガヨを包んだヘルシーで満足感ある逸品。</p>
+              <div class="item__foot">
+                <div class="labels">
+                  <span class="label label--vegan"><img src="assets/menu/icon-vegan.svg" alt="" width="10.8333" height="10.8333">ヴィーガン</span>
+                  <span class="label">パクチー抜き可</span>
+                </div>
+                <span class="heat" aria-label="辛さ 3段階中1"><span>辛さ</span><img src="assets/menu/chili-on.svg" alt="" width="10" height="11.25"><img src="assets/menu/chili-off.svg" alt="" width="10" height="11.875"><img src="assets/menu/chili-off.svg" alt="" width="10" height="11.875"></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- M-07 売り切れ（一覧からは消さず、薄く表示） -->
+          <article class="item is-soldout">
+            <div class="item__photo">
+              <img class="item__img" src="assets/menu/taco-chicken.jpg" alt="グリルチキンタコス" onerror="this.hidden=true">
+              <div class="soldout">
+                <span class="soldout__badge"><img src="assets/menu/icon-soldout.svg" alt="" width="15" height="15">本日分完売 / SOLD OUT</span>
+                <span class="soldout__note">次回仕込みをお楽しみに！</span>
+              </div>
+              <span class="price-pill price-pill--off"><s>¥520</s></span>
+            </div>
+            <div class="item__body">
+              <h3 class="item__name">グリルチキンタコス</h3>
+              <p class="item__sub">ライムマリネチキン ＆ チポトレマヨ</p>
+              <p class="item__desc">ライムとオレガノでマリネしたジューシーなチキンにチポトレマヨ。</p>
+              <div class="item__foot">
+                <div class="labels"><span class="label label--soldout">売り切れ</span></div>
+                <span class="heat heat--off" aria-label="辛さ 3段階中0"><span>辛さ</span><img src="assets/menu/chili-off-sold.svg" alt="" width="10" height="11.875"></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== M-02 カテゴリ：サイド ===== -->
+      <section class="cat" id="sides">
+        <div class="cat__head cat__head--sides">
+          <div class="cat__title">
+            <span class="cat__icon cat__icon--sides"><img src="assets/menu/sec-sides.svg" alt="" width="17.0833" height="18.3333"></span>
+            <h2>サイドメニュー<small>SIDES</small></h2>
+          </div>
+          <span class="cat__count">全2品</span>
+        </div>
+
+        <div class="cat__list">
+          <article class="item">
+            <div class="item__photo item__photo--side">
+              <img class="item__img" src="assets/menu/side-chips.jpg" alt="揚げたてトルティーヤチップス＆ワカモレ" onerror="this.hidden=true">
+              <span class="rank rank--2"><img src="assets/menu/rank2.svg" alt="" width="6.25" height="12.5">人気2位</span>
+              <span class="price-pill">¥480</span>
+            </div>
+            <div class="item__body">
+              <h3 class="item__name">揚げたてトルティーヤチップス＆ワカモレ</h3>
+              <p class="item__desc">注文ごとに揚げるサクサクチップスと、完熟アボカドの贅沢ディップ。</p>
+              <div class="item__foot">
+                <div class="labels"><span class="label label--vegan"><img src="assets/menu/icon-vegan.svg" alt="" width="10.8333" height="10.8333">ヴィーガン</span></div>
+                <span class="item__hint">スナックに最適</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item">
+            <div class="item__photo item__photo--side">
+              <img class="item__img" src="assets/menu/side-fries.jpg" alt="スパイシーフライドポテト（ケイジャン）" onerror="this.hidden=true">
+              <span class="price-pill">¥420</span>
+            </div>
+            <div class="item__body">
+              <h3 class="item__name">スパイシーフライドポテト（ケイジャン）</h3>
+              <p class="item__desc">カリッと揚げたポテトに特製チリスパイスをたっぷり絡めました。やみつきの味！</p>
+              <div class="item__foot">
+                <span class="item__hint">ボリューム満点</span>
+                <span class="heat" aria-label="辛さ 3段階中2"><span>辛さ</span><img src="assets/menu/chili-on.svg" alt="" width="10" height="11.25"><img src="assets/menu/chili-on.svg" alt="" width="10" height="11.25"><img src="assets/menu/chili-off.svg" alt="" width="10" height="11.875"></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== M-02 カテゴリ：ドリンク ===== -->
+      <section class="cat" id="drinks">
+        <div class="cat__head cat__head--drinks">
+          <div class="cat__title">
+            <span class="cat__icon cat__icon--drinks"><img src="assets/menu/sec-drinks.svg" alt="" width="15" height="15"></span>
+            <h2>ドリンク<small>DRINKS</small></h2>
+          </div>
+          <span class="cat__count">全3品</span>
+        </div>
+
+        <div class="cat__list cat__list--drinks">
+          <article class="drink">
+            <div class="drink__photo">
+              <img class="item__img" src="assets/menu/drink-lemonade.jpg" alt="自家製フレッシュレモネード" onerror="this.hidden=true">
+              <span class="drink__tag drink__tag--rec">おすすめ</span>
+            </div>
+            <div class="drink__body">
+              <div class="drink__top"><h3 class="drink__name">自家製フレッシュレモネード</h3><span class="drink__price">¥400</span></div>
+              <p class="drink__desc">生搾りレモンとハチミツの爽やかな甘酸っぱさ。スパイシータコスと抜群の相性。</p>
+            </div>
+          </article>
+
+          <article class="drink">
+            <div class="drink__photo">
+              <img class="item__img" src="assets/menu/drink-cola.jpg" alt="クラフトメキシカンコーラ" onerror="this.hidden=true">
+            </div>
+            <div class="drink__body">
+              <div class="drink__top"><h3 class="drink__name">クラフトメキシカンコーラ</h3><span class="drink__price">¥450</span></div>
+              <p class="drink__desc">サトウキビ天然糖を使用したコクのある輸入瓶コーラ。カットライム付き。</p>
+            </div>
+          </article>
+
+          <article class="drink">
+            <div class="drink__photo">
+              <img class="item__img" src="assets/menu/drink-beer.jpg" alt="コロナエキストラ" onerror="this.hidden=true">
+              <span class="drink__tag drink__tag--alc">お酒</span>
+            </div>
+            <div class="drink__body">
+              <div class="drink__top"><h3 class="drink__name">コロナエキストラ<span class="alc">ALC</span></h3><span class="drink__price">¥600</span></div>
+              <p class="drink__desc">キンキンに冷えたメキシコ定番ビール。カットライムをギュッと絞ってどうぞ。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== ご案内 ===== -->
+      <section class="guide" id="guide">
+        <h2 class="guide__title"><span class="guide__icon"><img src="assets/menu/info-head.svg" alt="" width="13.5" height="13.5"></span>カスタマイズ＆決済のご案内</h2>
+        <div class="guide__box">
+          <img src="assets/menu/icon-custom.svg" alt="" width="16.6667" height="18.6667">
+          <div><h3>無料カスタマイズ</h3><p>パクチー抜き、ハラペーニョ抜き、辛さ控えめなどのご要望はお気軽にスタッフへお申し付けください。</p></div>
+        </div>
+        <div class="guide__box">
+          <img src="assets/menu/icon-pay.svg" alt="" width="18.3333" height="15.3333">
+          <div><h3>各種キャッシュレス決済対応</h3><p>現金のほか、各種クレジットカード、交通系IC、PayPay・楽天ペイ・iD・QUICPayがご利用いただけます。</p></div>
+        </div>
+        <div class="guide__foot">
+          <p>※アレルギー情報はスタッフまでお尋ねください</p>
+          <a href="index.html#contact"><img src="assets/menu/icon-chat.svg" alt="" width="10.5" height="10.5">お問い合わせ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== M-09 Bottom tabs（このページは「メニュー」を選択中） ===== -->
+  <nav class="tabbar" aria-label="サイトメニュー">
+    <a class="tab" href="index.html#location"><span class="tab__icon" style="--icon:url(assets/nav-location.svg);--w:14.67px;--h:18.33px"></span>出店場所</a>
+    <a class="tab is-active" href="menu.html" aria-current="page"><span class="tab__icon" style="--icon:url(assets/nav-menu.svg);--w:16.5px;--h:16.5px"></span>メニュー</a>
+    <a class="tab" href="schedule.html"><span class="tab__icon" style="--icon:url(assets/nav-schedule.svg);--w:16.5px;--h:18.33px"></span>スケジュール</a>
+    <a class="tab" href="index.html#request"><span class="tab__icon" style="--icon:url(assets/nav-request.svg);--w:20.17px;--h:14.67px"></span>出店依頼</a>
+    <a class="tab" href="contact.html"><span class="tab__icon tab__icon--mail"></span>連絡先</a>
+  </nav>
+</div>
+<script src="menu.js"></script>
+</body>
+</html>

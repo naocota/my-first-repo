@@ -1,0 +1,117 @@
+/* ===== 今週の出店予定ページ（schedule.html）専用 =====
+   共通部分（ヘッダー・タブ・色の変数）は style.css を使う */
+
+.sched { padding: calc(var(--header-h) + 16px) 16px calc(var(--tab-h) + 40px); }
+
+/* --- C-01 見出しと期間 --- */
+.sched__head { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding-bottom: 16px; }
+.live-pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 4px 12px; border-radius: 999px;
+  background: #ffddb8; color: #2a1700;
+  font-weight: 500; font-size: 12px; line-height: 16px; letter-spacing: 0.6px;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+}
+.live-pill__dot { width: 8px; height: 8px; border-radius: 999px; background: #a33900; }
+.live-pill.is-closed { background: #d0dbed; color: #5a4138; }
+.live-pill.is-closed .live-pill__dot { background: #5a4138; }
+.sched__title { padding-top: 4px; font-weight: 500; font-size: 24px; line-height: 32px; letter-spacing: -0.24px; color: #121c2a; }
+.sched__period {
+  display: flex; align-items: center; gap: 6px;
+  font-weight: 700; font-size: 14px; line-height: 20px; letter-spacing: 0.35px; color: #a33900;
+}
+.sched__lead { font-weight: 500; font-size: 14px; line-height: 20px; color: #5a4138; }
+
+/* --- C-02 1週間の一覧 --- */
+.week { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.day {
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column; gap: 12px;
+  padding: 16px; border-radius: 12px; background: #fff;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+}
+.day__row { position: relative; display: flex; align-items: flex-start; gap: 16px; }
+
+/* 日付バッジ */
+.date {
+  min-width: 54px; padding: 6px 9.5px; border-radius: 8px; background: #e6eeff;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #121c2a; white-space: nowrap;
+}
+.date__month { font-weight: 700; font-size: 11px; line-height: 13.75px; letter-spacing: 0.66px; color: #5a4138; }
+.date__day { font-weight: 800; font-size: 20px; line-height: 25px; }
+.date__dow { font-weight: 500; font-size: 11px; line-height: 13.75px; letter-spacing: 0.66px; }
+.date__dow--sat { color: #a33900; }
+.date__dow--sun { color: #ba1a1a; }
+.date__today {
+  margin-bottom: 2px; padding: 0 6px; border-radius: 999px; background: #fff; color: #a33900;
+  font-weight: 500; font-size: 11px; line-height: 13.75px; letter-spacing: 0.55px;
+}
+
+/* 場所・時間 */
+.day__info { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+.day__place { display: flex; align-items: center; gap: 6px; padding-bottom: 4px; }
+.day__name { font-weight: 700; font-size: 14px; line-height: 20px; letter-spacing: 0.14px; color: #121c2a; }
+.day__time { display: flex; align-items: center; gap: 4px; font-size: 14px; line-height: 20px; color: #5a4138; }
+.day__tags { display: flex; flex-wrap: wrap; gap: 4px; padding-bottom: 4px; }
+.tag {
+  display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px;
+  background: #ffddb8; color: #2a1700;
+  font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; white-space: nowrap;
+}
+.tag--live { background: #1e8642; color: #f7fff3; }
+.tag--live::before { content: ""; width: 6px; height: 6px; border-radius: 999px; background: #f7fff3; }
+.tag--done { background: #d0dbed; color: #5a4138; }
+
+/* C-05 地図ボタン */
+.day__actions { display: flex; justify-content: flex-end; }
+.map-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  min-height: 36px; padding: 10px 16px; border-radius: 999px;
+  background: #a33900; color: #fff;
+  font-weight: 500; font-size: 12px; line-height: 16px; letter-spacing: 0.48px;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.map-btn:hover { filter: brightness(1.1); }
+.map-btn:active { transform: scale(0.97); }
+
+/* C-03 今日の強調 */
+.day--today { background: #ffdbce; filter: none; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); }
+.day--today::after {
+  content: ""; position: absolute; right: -24px; bottom: -24px; width: 96px; height: 96px;
+  border-radius: 999px; background: rgba(254, 166, 25, 0.2); filter: blur(24px); pointer-events: none;
+}
+.day--today .date { background: #a33900; color: #fff; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05)); }
+.day--today .date__day { font-weight: 900; }
+.day--today .date__dow { color: #fff; }
+.day--today .day__name { font-weight: 900; color: #370e00; }
+.day--today .day__time { font-weight: 700; color: #7f2b00; }
+.day__note { padding-top: 4px; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: #a33900; }
+.day--today .map-btn {
+  gap: 6px; padding: 10px 20px; background: #cc4900; color: #fffbff;
+  font-size: 14px; line-height: 20px; letter-spacing: 0.14px;
+  filter: none; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+/* C-04 お休みの日 */
+.day--closed { background: rgba(222, 233, 252, 0.6); filter: none; opacity: 0.6; }
+.day--closed .date { background: #d0dbed; color: #5a4138; }
+.day--closed .date__day { font-weight: 700; }
+.day--closed .day__info { align-self: center; }
+.day--closed .day__name { font-weight: 500; color: #5a4138; }
+.day--closed .day__time { font-weight: 500; align-items: flex-start; }
+.day--closed .day__time img { margin-top: 3.3px; }
+.day--closed.day--today { opacity: 1; }
+.status-pill {
+  padding: 3.5px 12px 4.5px; border-radius: 999px; background: #d0dbed; color: #5a4138;
+  font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px;
+}
+
+/* --- C-06 変更のお知らせ --- */
+.notice {
+  display: flex; align-items: flex-start; gap: 12px;
+  margin-top: 24px; padding: 16px; border-radius: 12px; background: #eff4ff;
+}
+.notice__title { font-weight: 500; font-size: 12px; line-height: 16px; letter-spacing: 0.48px; color: #855300; }
+.notice__text { padding-top: 3px; font-size: 14px; line-height: 22.75px; color: #5a4138; }

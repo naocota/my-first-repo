@@ -1,0 +1,159 @@
+/* ===== メニューページ（menu.html）専用（Figma: TACO TRUCK - v1 / 14:280） =====
+   共通部分（ヘッダー・タブ・色の変数）は style.css を使う */
+
+/* overflow-x: hidden のままだとカテゴリのボタンが上に固定されないため clip にする */
+.app { overflow-x: clip; }
+
+.mn { padding-bottom: calc(var(--tab-h) + 40px); background: #f8f9ff; min-height: 100vh; }
+
+/* --- M-01 見出し --- */
+.mn-head { padding: 16px 16px 4px; display: flex; flex-direction: column; gap: 4px; }
+.mn-head__badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.mn-badge {
+  display: inline-flex; align-items: center; gap: 4px; padding: 2px 10px; border-radius: 999px;
+  font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px;
+}
+.mn-badge--orange { background: #ffdbce; color: #370e00; }
+.mn-badge--green { background: #95f8a7; color: #00210a; }
+.mn-badge__dot { width: 6px; height: 6px; border-radius: 999px; background: #006b2f; }
+.mn-head__title { padding-top: 4px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.mn-head__title h1 { font-weight: 500; font-size: 26px; line-height: 34px; letter-spacing: -0.65px; color: #121c2a; }
+.mn-head__title p { font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); white-space: nowrap; }
+.mn-head__lead { font-weight: 500; font-size: 14px; line-height: 20px; color: var(--brown); }
+
+/* --- カテゴリへのジャンプ（スクロールしても上に残る） --- */
+.cat-nav {
+  position: sticky; top: var(--header-h); z-index: 10;
+  margin-bottom: 8px; padding: 8px 16px;
+  display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+  background: rgba(248, 249, 255, 0.95); backdrop-filter: blur(12px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.cat-nav::-webkit-scrollbar { display: none; }
+.cat-pill {
+  flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 38px; padding: 8px 16px; border-radius: 999px;
+  background: #d9e3f6; color: #121c2a;
+  font-weight: 500; font-size: 12px; line-height: 16px; letter-spacing: 0.48px; white-space: nowrap;
+}
+.cat-pill--sub { padding: 8px 12px; background: #eff4ff; color: var(--brown); }
+.cat-pill.is-active { background: #a33900; color: #fff; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05); }
+.cat-pill__icon {
+  width: var(--w); height: var(--h); background: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat;
+}
+
+.mn-body { padding: 0 16px 24px; display: flex; flex-direction: column; gap: 40px; }
+.cat, .guide { scroll-margin-top: calc(var(--header-h) + 62px); }
+
+/* --- M-02 カテゴリ見出し --- */
+.cat { display: flex; flex-direction: column; gap: 16px; }
+.cat__head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 6px; border-bottom: 2px solid rgba(163, 57, 0, 0.2); }
+.cat__head--sides { border-color: rgba(133, 83, 0, 0.2); }
+.cat__head--drinks { border-color: rgba(0, 107, 47, 0.2); }
+.cat__title { display: flex; align-items: center; gap: 8px; }
+.cat__icon { width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center; background: #ffdbce; }
+.cat__icon--sides { background: #ffddb8; }
+.cat__icon--drinks { background: #95f8a7; }
+.cat__title h2 { display: flex; flex-direction: column; gap: 6px; padding-bottom: 3px; font-weight: 500; font-size: 20px; line-height: 20px; color: #121c2a; }
+.cat__title small { font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.55px; color: var(--brown); }
+.cat__count { padding: 2px 8px; border-radius: 4px; background: #d9e3f6; color: var(--brown); font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; }
+.cat__list { display: flex; flex-direction: column; gap: 16px; }
+.cat__list--drinks { gap: 8px; }
+
+/* --- M-03 メニューカード --- */
+.item {
+  display: flex; flex-direction: column; gap: 8px; padding: 8px; overflow: hidden;
+  background: #fff; border-radius: 12px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.item__photo { position: relative; height: 176px; border-radius: 8px; overflow: hidden; background: #e6eeff; }
+.item__photo--side { height: 160px; }
+.item__img { width: 100%; height: 100%; object-fit: cover; }
+.item__body { display: flex; flex-direction: column; gap: 6px; padding: 0 2px; }
+.item__name { font-weight: 500; font-size: 20px; line-height: 25px; color: #121c2a; overflow-wrap: anywhere; }
+.item__sub { font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+.item__desc { font-weight: 500; font-size: 14px; line-height: 20px; color: var(--brown); }
+.item__foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; padding-top: 8px; }
+.item__hint { font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+
+.price-pill {
+  position: absolute; right: 10px; bottom: 10px; padding: 4px 12px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  color: #a33900; font-weight: 700; font-size: 12px; line-height: 16px; letter-spacing: 0.48px;
+}
+.price-pill--off { background: rgba(255, 255, 255, 0.8); color: var(--brown); }
+
+/* M-04 人気の目印 */
+.rank {
+  position: absolute; left: 10px; top: 10px; display: flex; align-items: center; gap: 4px;
+  padding: 4px 10px; border-radius: 999px;
+  font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+.rank--1 { background: #a33900; color: #fff; }
+.rank--2 { background: #cc4900; color: #fffbff; }
+.rank--3 { background: #fea619; color: #684000; }
+
+/* M-06 特徴のラベル（多いときは折り返す） */
+.labels { display: flex; flex-wrap: wrap; gap: 6px; }
+.label {
+  display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 4px;
+  background: #e6eeff; color: var(--brown); font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px;
+}
+.label--vegan { gap: 2px; background: #95f8a7; color: #00210a; }
+.label--soldout { background: #d9e3f6; }
+
+/* M-05 辛さ */
+.heat {
+  display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px;
+  background: #eff4ff; color: var(--brown); font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px;
+}
+.heat--hot { background: #ffdad6; color: #93000a; }
+.heat--off { background: #e6eeff; opacity: 0.5; }
+
+/* M-07 売り切れ */
+.item.is-soldout { opacity: 0.6; }
+.item.is-soldout .item__photo { background: #d0dbed; }
+.item.is-soldout .item__img { filter: grayscale(1); }
+.soldout {
+  position: absolute; inset: 0; padding: 8px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  background: rgba(18, 28, 42, 0.5); backdrop-filter: blur(2px);
+}
+.soldout__badge {
+  display: flex; align-items: center; gap: 6px; padding: 6px 16px; border-radius: 999px;
+  background: #ba1a1a; color: #fff; font-weight: 700; font-size: 14px; line-height: 20px; letter-spacing: 0.14px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+.soldout__note { color: #f8f9ff; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; }
+
+/* --- ドリンク（横並びの小さいカード） --- */
+.drink {
+  display: flex; align-items: center; gap: 8px; padding: 12px;
+  background: #fff; border-radius: 12px; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+.drink__photo { position: relative; flex: 0 0 96px; width: 96px; height: 96px; border-radius: 8px; overflow: hidden; background: #e6eeff; }
+.drink__tag { position: absolute; padding: 0 6px; border-radius: 4px; font-weight: 500; font-size: 10px; line-height: 20px; }
+.drink__tag--rec { left: 4px; top: 4px; background: #fea619; color: #684000; }
+.drink__tag--alc { right: 4px; bottom: 4px; background: rgba(217, 227, 246, 0.9); color: #121c2a; font-size: 9px; }
+.drink__body { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.drink__top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.drink__name { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-weight: 500; font-size: 14px; line-height: 20px; letter-spacing: 0.14px; color: #121c2a; }
+.drink__price { flex-shrink: 0; color: #a33900; font-weight: 700; font-size: 12px; line-height: 16px; letter-spacing: 0.48px; }
+.drink__desc { font-size: 14px; line-height: 20px; color: var(--brown); }
+.alc { padding: 0 6px; border-radius: 4px; background: #ffdad6; color: #ba1a1a; font-weight: 700; font-size: 10px; line-height: 20px; }
+
+/* --- ご案内 --- */
+.guide {
+  display: flex; flex-direction: column; gap: 8px; padding: 16px; border-radius: 16px;
+  background: #e6eeff; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+.guide__title { display: flex; align-items: center; gap: 8px; font-weight: 500; font-size: 20px; line-height: 28px; color: #121c2a; }
+.guide__icon { flex-shrink: 0; width: 28px; height: 28px; border-radius: 999px; display: grid; place-items: center; background: #a33900; }
+.guide__box { display: flex; align-items: flex-start; gap: 8px; padding: 10px; border-radius: 8px; background: #fff; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05); }
+.guide__box > img { margin-top: 2px; }
+.guide__box h3 { font-weight: 500; font-size: 12px; line-height: 16px; letter-spacing: 0.48px; color: #121c2a; }
+.guide__box p { font-size: 14px; line-height: 20px; color: var(--brown); }
+.guide__foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 4px; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+.guide__foot a { flex-shrink: 0; display: inline-flex; align-items: center; gap: 2px; min-height: 44px; color: #a33900; text-decoration: underline; }

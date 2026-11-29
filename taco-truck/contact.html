@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お問い合わせ｜TACO TRUCK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Plus+Jakarta+Sans:wght@500;700;800&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- ===== CO-11 Header（TOPと同じ。ロゴでTOPへ戻る） ===== -->
+  <header class="header">
+    <a href="index.html" class="brand" aria-label="TACO TRUCK トップページへ">
+      <img class="brand__logo" src="assets/logo.png" alt="TACO TRUCK ロゴ" width="32" height="32" onerror="this.hidden=true">
+      <span class="brand__name">TACO TRUCK</span>
+      <span class="badge-open"><span class="dot"></span>OPEN</span>
+    </a>
+    <div class="header__actions">
+      <a class="round-btn round-btn--soft" href="tel:09012345678" aria-label="トラックに電話する">
+        <img src="assets/icon-phone.svg" alt="" width="15" height="15">
+      </a>
+      <a class="round-btn round-btn--orange" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%B8%8B%E8%B0%B7%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88" target="_blank" rel="noopener" aria-label="出店場所への道順をGoogleマップで開く">
+        <img src="assets/icon-directions.svg" alt="" width="16.6667" height="16.6667">
+      </a>
+    </div>
+  </header>
+
+  <main class="main ct">
+    <!-- ===== CO-01 見出し ===== -->
+    <div class="ct-head">
+      <div class="ct-head__badges">
+        <span class="ct-badge ct-badge--orange"><span class="ct-badge__dot"></span>24時間オンライン受付中</span>
+        <span class="ct-badge ct-badge--blue"><img src="assets/contact/icon-reply.svg" alt="" width="9.33333" height="11.6667">通常2営業日以内に返信</span>
+      </div>
+      <div class="ct-head__title">
+        <h1>お問い合わせ</h1>
+        <span>CONTACT US</span>
+      </div>
+      <p class="ct-head__lead">出店リクエスト、ケータリングのご相談、メニューのアレルギー確認など、いつでもお気軽にどうぞ！スタッフが1通ずつ大切に拝見いたします。</p>
+    </div>
+
+    <!-- ===== CO-02 電話 ===== -->
+    <section class="card-ct phone">
+      <span class="phone__glow" aria-hidden="true"></span>
+      <div class="phone__top">
+        <span class="phone__icon"><img src="assets/contact/icon-phone-big.svg" alt="" width="16.5" height="16.5"></span>
+        <div class="phone__text">
+          <div class="phone__row">
+            <h2>お急ぎの方へ</h2>
+            <span class="phone__live"><span class="phone__live-dot"></span>キッチン稼働中</span>
+          </div>
+          <p>当日の出店場所確認や急ぎの連絡は直通ダイヤルへ</p>
+        </div>
+      </div>
+      <a class="phone__dial" href="tel:09012345678" aria-label="090-1234-5678 に電話をかける">
+        <span class="phone__num"><img src="assets/contact/icon-phone.svg" alt="" width="15" height="15">090-1234-5678</span>
+        <span class="phone__call">発信<img src="assets/contact/icon-call.svg" alt="" width="9.33333" height="9.33333"></span>
+      </a>
+      <p class="phone__note"><img src="assets/contact/icon-notice.svg" alt="" width="12.4097" height="15.3333">※ 調理中や移動中は電話に出られない場合があります。留守番電話を残していただくか、公式LINE・下のフォームをご利用ください。</p>
+    </section>
+
+    <!-- ===== CO-03 メール / CO-04 SNS ===== -->
+    <section class="quick">
+      <div class="quick__head"><h2>手軽なメッセージ窓口</h2><span>チャット感覚で相談</span></div>
+      <div class="quick__grid">
+        <a class="sns" href="https://line.me/" target="_blank" rel="noopener">
+          <span class="sns__top">
+            <span class="sns__icon sns__icon--line"><img src="assets/contact/icon-line.svg" alt="" width="18.3333" height="18.3333"></span>
+            <span class="sns__rec">おすすめ</span>
+          </span>
+          <span class="sns__name">公式 LINE</span>
+          <span class="sns__desc">友だち追加ですぐ質問OK</span>
+          <span class="sns__go">トークを開く<img src="assets/contact/icon-chevron.svg" alt="" width="4.93333" height="8"></span>
+        </a>
+        <a class="sns" href="https://www.instagram.com/" target="_blank" rel="noopener">
+          <span class="sns__top">
+            <span class="sns__icon sns__icon--ig"><img src="assets/contact/icon-instagram.svg" alt="" width="18.3333" height="16.5"></span>
+            <span class="sns__id">@tacotruck</span>
+          </span>
+          <span class="sns__name">Instagram DM</span>
+          <span class="sns__desc">日替わり出店速報も配信</span>
+          <span class="sns__go">DMを送る<img src="assets/contact/icon-chevron.svg" alt="" width="4.93333" height="8"></span>
+        </a>
+      </div>
+      <a class="mail" href="mailto:info@tacotruck.example">
+        <span class="mail__left">
+          <span class="mail__icon"><img src="assets/contact/icon-mail.svg" alt="" width="16.6667" height="13.3333"></span>
+          <span><span class="mail__label">メールで送る</span><span class="mail__addr">info@tacotruck.example</span></span>
+        </span>
+        <img src="assets/contact/icon-mail-send.svg" alt="" width="15.8333" height="13.3333">
+      </a>
+    </section>
+
+    <!-- ===== CO-05〜CO-10 フォーム ===== -->
+    <section class="card-ct form-card" id="form">
+      <div class="form-card__head">
+        <h2><img src="assets/contact/icon-form.svg" alt="" width="18" height="20">お問い合わせフォーム</h2>
+        <span class="form-card__time">所要時間 約2分</span>
+      </div>
+
+      <form class="form" id="contact-form" novalidate>
+        <!-- CO-05 種類 -->
+        <fieldset class="field" data-field="type">
+          <legend class="field__label">お問い合わせの種類 <em>[必須]</em></legend>
+          <div class="options">
+            <label class="option"><input type="radio" name="type" value="catering"><span class="option__mark"><img src="assets/contact/radio-check.svg" alt="" width="9.50833" height="7.01458"></span><span class="option__name">出店依頼・ケータリング</span><span class="option__hint">企業・イベント・フェス</span></label>
+            <label class="option"><input type="radio" name="type" value="menu"><span class="option__mark"><img src="assets/contact/radio-check.svg" alt="" width="9.50833" height="7.01458"></span><span class="option__name">メニュー・アレルギーについて</span><span class="option__hint">食材・原材料の確認</span></label>
+            <label class="option"><input type="radio" name="type" value="other"><span class="option__mark"><img src="assets/contact/radio-check.svg" alt="" width="9.50833" height="7.01458"></span><span class="option__name">その他のお問い合わせ</span><span class="option__hint">取材・ご意見・ご感想</span></label>
+          </div>
+          <p class="field__error" id="type-error" hidden><img src="assets/contact/icon-error.svg" alt="" width="12.5" height="12.5"><span></span></p>
+        </fieldset>
+
+        <!-- CO-06 お名前 -->
+        <div class="field" data-field="name">
+          <div class="field__top">
+            <label class="field__label" for="name">お名前 <em>[必須]</em></label>
+            <span class="field__status" aria-hidden="true"></span>
+          </div>
+          <div class="field__box">
+            <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="例：タコス 太郎" aria-describedby="name-error">
+            <span class="field__icon" aria-hidden="true"></span>
+          </div>
+          <p class="field__error" id="name-error" hidden><img src="assets/contact/icon-error.svg" alt="" width="12.5" height="12.5"><span></span></p>
+        </div>
+
+        <!-- CO-07 メールアドレス -->
+        <div class="field" data-field="email">
+          <div class="field__top">
+            <label class="field__label" for="email">メールアドレス <em>[必須]</em></label>
+            <span class="field__status" aria-hidden="true"></span>
+          </div>
+          <div class="field__box">
+            <input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="例：name@example.com" aria-describedby="email-error">
+            <span class="field__icon" aria-hidden="true"></span>
+          </div>
+          <p class="field__error" id="email-error" hidden><img src="assets/contact/icon-error.svg" alt="" width="12.5" height="12.5"><span></span></p>
+        </div>
+
+        <!-- CO-08 お問い合わせ内容 -->
+        <div class="field" data-field="message">
+          <div class="field__top">
+            <label class="field__label" for="message">お問い合わせ内容 <em>[必須]</em></label>
+            <span class="field__hint">出店日時やご予算など</span>
+          </div>
+          <textarea class="input input--area" id="message" name="message" rows="6" placeholder="例：来月15日の社内イベント（約50名）での出店をお願いしたく、ご連絡しました。" aria-describedby="message-error message-count"></textarea>
+          <div class="field__foot">
+            <span>※ 改行もそのまま送信されます</span>
+            <span id="message-count" aria-live="polite">0 / 1000文字</span>
+          </div>
+          <p class="field__error" id="message-error" hidden><img src="assets/contact/icon-error.svg" alt="" width="12.5" height="12.5"><span></span></p>
+        </div>
+
+        <!-- CO-09 同意 -->
+        <div class="field" data-field="agree">
+          <label class="consent">
+            <input type="checkbox" id="agree" name="agree" aria-describedby="agree-error">
+            <span class="consent__box"><img src="assets/contact/checkbox-check.svg" alt="" width="10.8667" height="8.01667"></span>
+            <span class="consent__text">
+              <span class="consent__main"><strong>プライバシーポリシー（個人情報の取り扱い）</strong>に同意して送信する</span>
+              <span class="consent__sub">入力いただいた情報はご連絡・ご案内のみに使用いたします。</span>
+            </span>
+          </label>
+          <p class="field__error" id="agree-error" hidden><img src="assets/contact/icon-error.svg" alt="" width="12.5" height="12.5"><span></span></p>
+        </div>
+
+        <!-- CO-10 送信 -->
+        <p class="send-error" id="send-error" role="alert" hidden></p>
+        <button class="submit" type="submit"><img src="assets/contact/icon-send.svg" alt="" width="15.8333" height="13.3333"><span>送信する</span></button>
+      </form>
+
+      <!-- 送信完了 -->
+      <div class="done" id="done" hidden tabindex="-1">
+        <span class="done__icon"><img src="assets/contact/input-ok.svg" alt="" width="16.6667" height="16.6667"></span>
+        <h3>送信しました</h3>
+        <p>お問い合わせありがとうございます。2営業日以内にご返信します。</p>
+        <p class="done__note">※ この演習用サイトでは、実際には送信されません。</p>
+      </div>
+    </section>
+
+    <!-- ===== よくあるご質問 ===== -->
+    <section class="faq">
+      <h2><img src="assets/contact/icon-faq.svg" alt="" width="18.3333" height="18.3333">出店に関するよくあるご質問</h2>
+      <div class="faq__item">
+        <h3>Q. スペースや電源はどうすればいいですか？</h3>
+        <p>普通乗用車1台分（幅2.0m×長さ4.8m程度）の平坦な駐車区画があれば出店可能です。発電機を積載しているため、電源のない屋外広場や公園でも調理可能です。</p>
+      </div>
+      <div class="faq__item">
+        <h3>Q. 最低保証や食数の目安はありますか？</h3>
+        <p>平日・休日や移動距離によって異なりますが、目安30食〜ご対応可能です。柔軟にご相談に応じますのでお気軽にお書き添えください。</p>
+      </div>
+      <p class="faq__foot"><span>その他、アレルギー対応等のご相談も大歓迎です</span><img src="assets/contact/icon-truck.svg" alt="" width="14.6667" height="10.6667"></p>
+    </section>
+  </main>
+
+  <!-- ===== CO-12 Bottom tabs（このページは「連絡先」を選択中） ===== -->
+  <nav class="tabbar" aria-label="サイトメニュー">
+    <a class="tab" href="index.html#location"><span class="tab__icon" style="--icon:url(assets/nav-location.svg);--w:14.67px;--h:18.33px"></span>出店場所</a>
+    <a class="tab" href="menu.html"><span class="tab__icon" style="--icon:url(assets/nav-menu.svg);--w:16.5px;--h:16.5px"></span>メニュー</a>
+    <a class="tab" href="schedule.html"><span class="tab__icon" style="--icon:url(assets/nav-schedule.svg);--w:16.5px;--h:18.33px"></span>スケジュール</a>
+    <a class="tab" href="index.html#request"><span class="tab__icon" style="--icon:url(assets/nav-request.svg);--w:20.17px;--h:14.67px"></span>出店依頼</a>
+    <a class="tab is-active" href="contact.html" aria-current="page"><span class="tab__icon tab__icon--mail"></span>連絡先</a>
+  </nav>
+</div>
+<script src="contact.js"></script>
+</body>
+</html>

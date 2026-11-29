@@ -1,0 +1,184 @@
+/* ===== お問い合わせページ（contact.html）専用（Figma: TACO TRUCK - v1 / 14:647） =====
+   共通部分（ヘッダー・タブ・色の変数）は style.css を使う */
+
+.ct {
+  padding: calc(var(--header-h) + 8px) 16px calc(var(--tab-h) + 40px);
+  display: flex; flex-direction: column; gap: 24px;
+  background: #f8f9ff; min-height: 100vh;
+}
+.ct h1, .ct h2, .ct h3 { font-weight: 500; }
+
+/* --- CO-01 見出し --- */
+.ct-head { display: flex; flex-direction: column; gap: 4px; }
+.ct-head__badges { display: flex; flex-wrap: wrap; gap: 4px; }
+.ct-badge {
+  display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px;
+  font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px;
+}
+.ct-badge--orange { gap: 6px; padding: 4px 12px; background: #ffddb8; color: #2a1700; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05); }
+.ct-badge--blue { background: #dee9fc; color: var(--brown); }
+.ct-badge__dot { width: 8px; height: 8px; border-radius: 999px; background: #006b2f; }
+.ct-head__title { padding-top: 4px; display: flex; justify-content: space-between; align-items: baseline; }
+.ct-head__title h1 { font-size: 26px; line-height: 34px; letter-spacing: -0.65px; color: #121c2a; }
+.ct-head__title span { font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.55px; color: #a33900; }
+.ct-head__lead { font-size: 14px; line-height: 22.75px; color: var(--brown); }
+
+.card-ct { position: relative; overflow: hidden; background: #fff; border-radius: 12px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); padding: 16px; }
+
+/* --- CO-02 電話 --- */
+.phone { display: flex; flex-direction: column; gap: 8px; }
+.phone__glow { position: absolute; right: -40px; top: -40px; width: 128px; height: 128px; border-radius: 999px; background: rgba(163, 57, 0, 0.1); filter: blur(40px); pointer-events: none; }
+.phone > * { position: relative; }
+.phone__top { display: flex; align-items: flex-start; gap: 8px; }
+.phone__icon { flex-shrink: 0; width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; background: #ffdbce; }
+.phone__text { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.phone__row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.phone__row h2 { font-size: 12px; line-height: 16px; letter-spacing: 0.48px; color: #121c2a; }
+.phone__live { display: inline-flex; align-items: center; gap: 3px; color: #006b2f; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; white-space: nowrap; }
+.phone__live-dot { width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+.phone__text p { font-size: 14px; line-height: 20px; color: var(--brown); }
+.phone__dial {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  min-height: 56px; padding: 14px 16px; border-radius: 8px; background: #eff4ff;
+  transition: background 0.12s ease;
+}
+.phone__dial:hover { background: #e4ecff; }
+.phone__num { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 20px; line-height: 28px; letter-spacing: 1px; color: #121c2a; }
+.phone__call { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #a33900; color: #fff; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; }
+.phone__note { display: flex; align-items: flex-start; gap: 6px; padding: 10px; border-radius: 8px; background: rgba(222, 233, 252, 0.6); font-weight: 700; font-size: 11px; line-height: 16.5px; letter-spacing: 0.66px; color: var(--brown); }
+
+/* --- CO-03 / CO-04 メッセージ窓口 --- */
+.quick { display: flex; flex-direction: column; gap: 6px; }
+.quick__head { display: flex; justify-content: space-between; align-items: center; }
+.quick__head h2 { font-size: 12px; line-height: 16px; letter-spacing: 0.6px; color: var(--brown); }
+.quick__head span { font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: #a33900; }
+.quick__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sns {
+  display: flex; flex-direction: column; padding: 8px; border-radius: 12px; background: #fff;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05); transition: transform 0.12s ease;
+}
+.sns:active, .mail:active { transform: scale(0.98); }
+.sns__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.sns__icon { width: 36px; height: 36px; border-radius: 999px; display: grid; place-items: center; }
+.sns__icon--line { background: rgba(6, 199, 85, 0.15); }
+.sns__icon--ig { background: rgba(163, 57, 0, 0.1); }
+.sns__rec { padding: 2px 8px; border-radius: 999px; background: #ffddb8; color: #2a1700; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; }
+.sns__id { font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+.sns__name { font-weight: 700; font-size: 18px; line-height: 28px; color: #121c2a; }
+.sns__desc { margin-top: 2px; font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+.sns__go { margin-top: 4px; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: #a33900; }
+.mail {
+  margin-top: 2px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding: 8px; border-radius: 12px; background: #fff; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+.mail__left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.mail__left > span:last-child { display: flex; flex-direction: column; min-width: 0; }
+.mail__icon { flex-shrink: 0; width: 36px; height: 36px; border-radius: 999px; display: grid; place-items: center; background: #dee9fc; }
+.mail__label { font-weight: 500; font-size: 12px; line-height: 16px; letter-spacing: 0.48px; color: #121c2a; }
+.mail__addr { font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); overflow-wrap: anywhere; user-select: text; }
+
+/* --- フォーム --- */
+.form-card { display: flex; flex-direction: column; gap: 16px; scroll-margin-top: calc(var(--header-h) + 8px); }
+.form-card__head { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-bottom: 4px; }
+.form-card__head h2 { display: flex; align-items: center; gap: 8px; font-size: 20px; line-height: 28px; color: #121c2a; }
+.form-card__time { flex-shrink: 0; padding: 2px 8px; border-radius: 999px; background: #dee9fc; color: var(--brown); font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; }
+
+.form { display: flex; flex-direction: column; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.field__top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.field__label { padding: 0; font-weight: 700; font-size: 12px; line-height: 16px; letter-spacing: 0.48px; color: #121c2a; }
+fieldset .field__label { margin-bottom: 6px; }
+.field__label em { font-style: normal; font-weight: 400; color: #a33900; }
+.field__hint { font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+
+/* 入力欄の右上の状態（入力完了／要確認） */
+.field__status { display: none; align-items: center; gap: 4px; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; }
+.field__status::before { content: ""; width: 11.667px; height: 11.667px; background: center / contain no-repeat; }
+.field[data-state="ok"] .field__status { display: inline-flex; color: #006b2f; }
+.field[data-state="ok"] .field__status::after { content: "入力完了"; }
+.field[data-state="ok"] .field__status::before { background-image: url(assets/contact/icon-ok.svg); }
+.field[data-state="error"] .field__status { display: inline-flex; gap: 2px; color: #ba1a1a; }
+.field[data-state="error"] .field__status::after { content: "要確認"; }
+.field[data-state="error"] .field__status::before { background-image: url(assets/contact/icon-warn.svg); }
+
+.field__box { position: relative; }
+.input {
+  display: block; width: 100%; padding: 12px 44px 12px 14px; border: 2px solid transparent; border-radius: 8px;
+  background: #eff4ff; color: #121c2a; font: inherit; font-size: 16px; line-height: 24px;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.input::placeholder { color: rgba(90, 65, 54, 0.55); }
+.input:focus { outline: none; border-color: #a33900; background: #fff; }
+.input--area { padding: 12px 14px; line-height: 26px; resize: vertical; min-height: 140px; overflow-wrap: anywhere; }
+.field__icon { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); display: none; background: center / contain no-repeat; pointer-events: none; }
+.field[data-state="ok"] .field__icon { display: block; width: 16.667px; height: 16.667px; background-image: url(assets/contact/input-ok.svg); }
+.field[data-state="error"] .field__icon { display: block; width: 18.333px; height: 15.833px; background-image: url(assets/contact/input-error.svg); }
+.field[data-state="error"] .input { background: #ffdad6; color: #93000a; }
+.field[data-state="error"] .input:focus { border-color: #ba1a1a; }
+
+.field__foot { display: flex; justify-content: space-between; gap: 8px; padding: 0 4px; font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+.field__foot .is-over { color: #ba1a1a; }
+.field__error { display: flex; align-items: flex-start; gap: 6px; padding: 0 4px; font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: #ba1a1a; }
+.field__error[hidden] { display: none; }
+.field__error img { margin-top: 1px; }
+
+/* CO-05 種類の選択（カード型ラジオボタン） */
+.options { display: flex; flex-direction: column; gap: 8px; }
+.option {
+  position: relative; display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 12px; border-radius: 12px;
+  background: #eff4ff; cursor: pointer; border: 2px solid transparent; transition: background 0.12s ease;
+}
+.option input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.option__mark { flex-shrink: 0; width: 20px; height: 20px; border-radius: 999px; display: grid; place-items: center; background: #d9e3f6; }
+.option__mark img { visibility: hidden; }
+.option__name { flex: 1 1 auto; min-width: 0; font-weight: 500; font-size: 14px; line-height: 20px; letter-spacing: 0.14px; color: #121c2a; }
+.option__hint { flex-shrink: 0; max-width: 40%; text-align: right; font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+.option:has(input:checked) { background: rgba(163, 57, 0, 0.1); }
+.option:has(input:checked) .option__mark { background: #a33900; }
+.option:has(input:checked) .option__mark img { visibility: visible; }
+.option:has(input:checked) .option__hint { color: #a33900; }
+.option:has(input:focus-visible) { border-color: #a33900; }
+.field[data-state="error"] .option { background: #fff1ef; }
+
+/* CO-09 同意チェック */
+.consent { display: flex; align-items: flex-start; gap: 10px; padding: 12px; border-radius: 8px; background: #eff4ff; cursor: pointer; border: 2px solid transparent; }
+.consent input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.consent__box { flex-shrink: 0; margin-top: 2px; width: 20px; height: 20px; border-radius: 4px; display: grid; place-items: center; background: #fff; border: 2px solid #d0dbed; }
+.consent__box img { visibility: hidden; }
+.consent:has(input:checked) .consent__box { background: #a33900; border-color: #a33900; }
+.consent:has(input:checked) .consent__box img { visibility: visible; }
+.consent:has(input:focus-visible) { border-color: #a33900; }
+.field[data-state="error"] .consent { background: #fff1ef; }
+.consent__text { display: flex; flex-direction: column; gap: 2px; }
+.consent__main { font-weight: 500; font-size: 12px; line-height: 15px; letter-spacing: 0.48px; color: #121c2a; }
+.consent__main strong { font-weight: 500; color: #a33900; }
+.consent__sub { font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }
+
+/* CO-10 送信ボタン */
+.submit {
+  display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 48px; padding: 14px 24px;
+  border: 0; border-radius: 999px; background: #a33900; color: #fff; font: inherit; font-weight: 500; font-size: 14px; line-height: 20px; letter-spacing: 0.14px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.submit:hover { filter: brightness(1.1); }
+.submit:active { transform: scale(0.98); }
+.submit:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.submit:disabled { opacity: 0.6; cursor: wait; transform: none; filter: none; }
+.send-error { padding: 10px 12px; border-radius: 8px; background: #ffdad6; color: #93000a; font-weight: 700; font-size: 12px; line-height: 18px; }
+
+/* 送信完了 */
+.done { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 8px; text-align: center; outline: none; }
+.done[hidden] { display: none; }
+.done__icon { width: 48px; height: 48px; border-radius: 999px; display: grid; place-items: center; background: #95f8a7; }
+.done h3 { font-size: 20px; line-height: 28px; color: #121c2a; }
+.done p { font-size: 14px; line-height: 22px; color: var(--brown); }
+.done .done__note { font-size: 11px; line-height: 16px; }
+
+/* --- よくあるご質問 --- */
+.faq { display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 12px; background: #eff4ff; }
+.faq h2 { display: flex; align-items: center; gap: 8px; font-size: 18px; line-height: 28px; color: #121c2a; }
+.faq__item { display: flex; flex-direction: column; gap: 3px; padding: 12px; border-radius: 8px; background: #fff; }
+.faq__item h3 { font-weight: 700; font-size: 12px; line-height: 16px; letter-spacing: 0.48px; color: #a33900; }
+.faq__item p { font-size: 14px; line-height: 22.75px; color: var(--brown); }
+.faq__foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 4px; font-weight: 700; font-size: 11px; line-height: 14px; letter-spacing: 0.66px; color: var(--brown); }

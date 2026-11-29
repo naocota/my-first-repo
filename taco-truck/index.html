@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TACO TRUCK｜本日の出店場所とおすすめメニュー</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;700;800&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="top">
+
+  <!-- ===== F-01 / F-02 Header ===== -->
+  <header class="header">
+    <a href="#top" class="brand" aria-label="TACO TRUCK ページの先頭へ">
+      <img class="brand__logo" src="assets/logo.png" alt="TACO TRUCK ロゴ" width="32" height="32" onerror="this.hidden=true">
+      <span class="brand__name">TACO TRUCK</span>
+      <span class="badge-open"><span class="dot"></span>OPEN</span>
+    </a>
+    <div class="header__actions">
+      <a class="round-btn round-btn--soft" href="tel:09012345678" aria-label="トラックに電話する">
+        <img src="assets/icon-phone.svg" alt="" width="15" height="15">
+      </a>
+      <a class="round-btn round-btn--orange" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%B8%8B%E8%B0%B7%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88" target="_blank" rel="noopener" aria-label="出店場所への道順をGoogleマップで開く">
+        <img src="assets/icon-directions.svg" alt="" width="16.6667" height="16.6667">
+      </a>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- ===== Location (hero) ===== -->
+    <section class="location" id="location" data-tab="location">
+      <div class="alert">
+        <span class="dot dot--live"></span>
+        <p>渋谷キャストで営業中！ 売り切れ次第終了 11:30 - 15:00</p>
+      </div>
+
+      <div class="card loc-card">
+        <div class="loc-card__head">
+          <div class="loc-card__titles">
+            <p class="eyebrow"><img src="assets/icon-pin.svg" alt="" width="12" height="15">現在の出店スポット</p>
+            <h1 class="loc-card__name">渋谷キャスト ガーデン広場</h1>
+            <p class="loc-card__addr"><img src="assets/icon-address.svg" alt="" width="8.75" height="12.5">東京都渋谷区渋谷1-23-21（明治通り沿い）</p>
+          </div>
+          <span class="tag-until">本日15時迄</span>
+        </div>
+
+        <div class="map">
+          <img class="map__img" src="assets/map.png" alt="渋谷キャスト周辺の地図" onerror="this.hidden=true">
+          <span class="map__status"><span class="dot dot--live dot--sm"></span>キッチンカー停車・販売中</span>
+          <div class="map__pin" aria-hidden="true">
+            <span class="map__pin-label"><img src="assets/icon-truck.svg" alt="" width="14.6667" height="10.6667">TACO TRUCK ここ！</span>
+            <span class="map__pin-mark"><img src="assets/map-pin.svg" alt="" width="37.3333" height="43.6667"></span>
+          </div>
+          <div class="map__route">
+            <span><img src="assets/icon-walk.svg" alt="" width="8.66667" height="14.3333">JR渋谷駅 B1出口より徒歩3分</span>
+            <span class="map__route-hint">歩道橋渡ってすぐ</span>
+          </div>
+        </div>
+
+        <div class="amenities">
+          <span class="amenity"><img src="assets/icon-rain.svg" alt="" width="16.5" height="12.75">雨天OK・大屋根あり</span>
+          <span class="amenity"><img src="assets/icon-bench.svg" alt="" width="15" height="15"><span class="amenity__text">ベンチ・テラス席完備</span></span>
+        </div>
+
+        <div class="loc-actions">
+          <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%B8%8B%E8%B0%B7%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88" target="_blank" rel="noopener">
+            <img src="assets/icon-navigate.svg" alt="" width="20" height="20">
+            <span>ここへ行く（Googleマップナビ起動）</span>
+          </a>
+          <a class="btn btn--grey" href="schedule.html">
+            <img src="assets/icon-calendar.svg" alt="" width="13.5" height="15">
+            <span>今週の出店予定</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Today's menu ===== -->
+    <section class="section" id="menu" data-tab="menu">
+      <div class="sec-head">
+        <p class="eyebrow eyebrow--en"><img src="assets/icon-fork.svg" alt="" width="11.25" height="15">TODAY'S MENU</p>
+        <h2 class="sec-title">今日のおすすめ3品</h2>
+      </div>
+
+      <div class="menu-list">
+        <article class="card menu-card">
+          <div class="menu-card__photo">
+            <img src="assets/menu-carnitas.png" alt="極上カルニータスのタコス" onerror="this.hidden=true">
+            <span class="pill pill--orange">人気1位</span>
+            <span class="spice">辛さ★</span>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3 class="menu-card__name">極上カルニータス</h3>
+              <p class="price"><span>¥850</span><small>/2P</small></p>
+            </div>
+            <p class="menu-card__desc">8時間煮込み豚肉と爽快サルサヴェルデ。コーントルティーヤ使用。</p>
+            <div class="chips"><span class="chip">パクチー抜き可</span></div>
+          </div>
+        </article>
+
+        <article class="card menu-card">
+          <div class="menu-card__photo">
+            <img src="assets/menu-chipotle.png" alt="チポトレチキンのタコス" onerror="this.hidden=true">
+            <span class="pill pill--yellow">スパイシー</span>
+            <span class="spice">辛さ★★</span>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3 class="menu-card__name">チポトレチキン</h3>
+              <p class="price"><span>¥800</span><small>/2P</small></p>
+            </div>
+            <p class="menu-card__desc">燻製唐辛子マリネの直火チキン＆自家製ピコデガヨ。</p>
+            <div class="chips"><span class="chip">高タンパク</span></div>
+          </div>
+        </article>
+
+        <article class="card menu-card">
+          <div class="menu-card__photo">
+            <img src="assets/menu-avocado.png" alt="アボカド＆ビーンズのタコス" onerror="this.hidden=true" style="--x:-39.51%;--w:179.02%">
+            <span class="pill pill--green">ヘルシー</span>
+            <span class="spice">辛さ★</span>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3 class="menu-card__name">アボカド＆ビーンズ</h3>
+              <p class="price"><span>¥780</span><small>/2P</small></p>
+            </div>
+            <p class="menu-card__desc">濃厚アボカドと有機黒豆、ハラペーニョピクルスの相性抜群。</p>
+            <div class="chips"><span class="chip chip--green">ヴィーガン</span><span class="chip">食物繊維</span></div>
+          </div>
+        </article>
+      </div>
+      <!-- F-15 メニューページへのボタン -->
+      <a class="btn btn--grey menu-more" href="menu.html">
+        <img src="assets/icon-fork.svg" alt="" width="11.25" height="15">
+        <span>メニューをすべて見る</span>
+      </a>
+    </section>
+
+    <!-- ===== Catering / request ===== -->
+    <section class="section" id="request" data-tab="request">
+      <div class="cater">
+        <span class="cater__badge"><img src="assets/icon-truck.svg" alt="" width="14.6667" height="10.6667">出店依頼・ケータリング</span>
+        <h2 class="cater__title">オフィス街・イベント・学祭へ<br>出店いたします！</h2>
+        <p class="cater__text">オフィスビルのランチスペース、フェス、撮影現場のロケ弁、アウトドアイベントまで。本格タコスキッチンカーが駆けつけます！</p>
+        <ul class="cater__points">
+          <li><img src="assets/icon-check.svg" alt="" width="15" height="15">最小30食〜1000食以上の大規模まで柔軟対応</li>
+          <li><img src="assets/icon-check.svg" alt="" width="15" height="15">自給電源車完備！電源のない屋外広場でも出店OK</li>
+          <li><img src="assets/icon-check.svg" alt="" width="15" height="15">ご予算・客層に合わせたオリジナルプラン無料見積</li>
+        </ul>
+        <a class="btn btn--primary btn--md" href="mailto:info@tacotruck.example?subject=%E5%87%BA%E5%BA%97%E4%BE%9D%E9%A0%BC%E3%83%BB%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A">
+          <span>出店依頼・お見積もりはこちら</span>
+          <img src="assets/icon-send.svg" alt="" width="14.25" height="12">
+        </a>
+        <span class="cater__glow" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ===== Hours & contact ===== -->
+    <section class="section" id="contact" data-tab="contact">
+      <div class="sec-head">
+        <p class="eyebrow eyebrow--en"><img src="assets/icon-info.svg" alt="" width="15" height="15">INFO &amp; CONTACT</p>
+        <h2 class="sec-title">営業時間・連絡先</h2>
+      </div>
+      <div class="card info">
+        <div class="info__row">
+          <span class="info__icon"><img src="assets/icon-clock.svg" alt="" width="16.6667" height="16.6667"></span>
+          <div>
+            <h3 class="info__label">基本営業時間</h3>
+            <p class="info__text">ランチ：11:30 〜 15:00（売り切れ次第終了）<br>ディナー（不定期出店）：17:30 〜 20:30</p>
+          </div>
+        </div>
+        <div class="info__row">
+          <span class="info__icon"><img src="assets/icon-holiday.svg" alt="" width="15" height="16.6667"></span>
+          <div>
+            <h3 class="info__label">定休日</h3>
+            <p class="info__text">不定休（天候・仕込み・ケータリング状況により変動あり）<br>最新の出店日は<a href="schedule.html">今週の出店予定</a>をご確認ください</p>
+          </div>
+        </div>
+        <div class="info__row">
+          <span class="info__icon"><img src="assets/icon-phone.svg" alt="" width="15" height="15"></span>
+          <div>
+            <h3 class="info__label">トラック直通電話</h3>
+            <a class="info__link" href="tel:09012345678">090-1234-5678</a>
+            <p class="info__note">※調理中は出られない場合がございます</p>
+          </div>
+        </div>
+        <div class="info__row">
+          <!-- メール：Figmaに無い要素のため、アイコンは他のアイコンに合わせて作成 -->
+          <span class="info__icon"><svg width="16" height="13" viewBox="0 0 16 13" aria-hidden="true"><path fill="#A04100" d="M2 0h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Zm0 2v.4l6 3.9 6-3.9V2H2Zm12 2.8L8.6 8.3a1.1 1.1 0 0 1-1.2 0L2 4.8V11h12V4.8Z"/></svg></span>
+          <div>
+            <h3 class="info__label">メール</h3>
+            <a class="info__link info__link--mail" href="mailto:info@tacotruck.example">info@tacotruck.example</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <p class="footer__brand">TACO TRUCK CO.</p>
+      <p class="footer__tagline">Crafted Street Tacos</p>
+    </div>
+    <nav class="footer__links" aria-label="フッターリンク">
+      <a class="fpill" href="#request">出店依頼</a>
+      <a class="fpill fpill--en" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="assets/icon-instagram.svg" alt="" width="13.3333" height="12">Instagram</a>
+      <a class="fpill fpill--en" href="https://line.me/" target="_blank" rel="noopener"><img src="assets/icon-line.svg" alt="" width="13.3333" height="13.3333">LINE公式</a>
+      <a class="fpill" href="#contact">お問い合わせ</a>
+    </nav>
+    <p class="footer__copy">© TACO TRUCK ALL RIGHTS RESERVED.</p>
+  </footer>
+
+  <!-- ===== F-03 / F-04 Bottom tabs ===== -->
+  <nav class="tabbar" aria-label="ページ内メニュー">
+    <a class="tab" href="#location" data-target="location"><span class="tab__icon" style="--icon:url(assets/nav-location.svg);--w:14.67px;--h:18.33px"></span>出店場所</a>
+    <a class="tab" href="menu.html"><span class="tab__icon" style="--icon:url(assets/nav-menu.svg);--w:16.5px;--h:16.5px"></span>メニュー</a>
+    <a class="tab" href="schedule.html"><span class="tab__icon" style="--icon:url(assets/nav-schedule.svg);--w:16.5px;--h:18.33px"></span>スケジュール</a>
+    <a class="tab" href="#request" data-target="request"><span class="tab__icon" style="--icon:url(assets/nav-request.svg);--w:20.17px;--h:14.67px"></span>出店依頼</a>
+    <!-- 連絡先タブ：Figmaに無い要素のため、アイコンは他のタブに合わせて作成 -->
+    <a class="tab" href="contact.html"><span class="tab__icon tab__icon--mail"></span>連絡先</a>
+  </nav>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

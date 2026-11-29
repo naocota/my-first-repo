@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="37.3333" height="43.6667" viewBox="0 0 37.3333 43.6667" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Shadow" filter="url(#filter0_dd_0_26)">
+<path id="Icon" d="M18.6667 17.8333C19.5375 17.8333 20.283 17.5233 20.9031 16.9031C21.5233 16.283 21.8333 15.5375 21.8333 14.6667C21.8333 13.7958 21.5233 13.0503 20.9031 12.4302C20.283 11.8101 19.5375 11.5 18.6667 11.5C17.7958 11.5 17.0503 11.8101 16.4302 12.4302C15.8101 13.0503 15.5 13.7958 15.5 14.6667C15.5 15.5375 15.8101 16.283 16.4302 16.9031C17.0503 17.5233 17.7958 17.8333 18.6667 17.8333V17.8333M18.6667 33.6667C14.4181 30.0514 11.2448 26.6934 9.14687 23.5927C7.04896 20.492 6 17.6222 6 14.9833C6 11.025 7.27326 7.87153 9.81979 5.52292C12.3663 3.17431 15.3153 2 18.6667 2C22.0181 2 24.967 3.17431 27.5135 5.52292C30.0601 7.87153 31.3333 11.025 31.3333 14.9833C31.3333 17.6222 30.2844 20.492 28.1865 23.5927C26.0885 26.6934 22.9153 30.0514 18.6667 33.6667V33.6667" fill="#FF6B00"/>
+</g>
+<defs>
+<filter id="filter0_dd_0_26" x="0" y="0" width="37.3333" height="43.6667" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.07 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_26"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.06 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_26" result="effect2_dropShadow_0_26"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_26" result="shape"/>
+</filter>
+</defs>
+</svg>
